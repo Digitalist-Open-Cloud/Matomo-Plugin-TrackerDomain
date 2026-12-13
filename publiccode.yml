@@ -1,0 +1,42 @@
+publiccodeYmlVersion: "0"
+
+name: "Tracker Domain"
+url: "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-TrackerDomain"
+platforms:
+  - web
+categories:
+  - data-analytics
+  - it-management
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Sets the domain of the tracking code of Matomo, for when the user interface is on another domain than the tracker."
+    longDescription: |
+      Tracker Domain is a plugin for Matomo for installations where the user interface and the
+      tracker are on different domains. It replaces the address of Matomo in the JavaScript
+      tracking code and in the code of Matomo Tag Manager with a domain you set, in the
+      settings or in the config file.
+    features:
+      - "A domain of its own for the tracking code"
+      - "Covers the JavaScript tracker and Matomo Tag Manager"
+      - "Set in the general settings or in the config file"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
